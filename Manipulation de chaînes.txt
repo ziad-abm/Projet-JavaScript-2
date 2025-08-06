@@ -1,0 +1,17 @@
+// Inverser une chaîne
+function inverserChaine(chaine) {
+  return chaine.split('').reverse().join('');
+}
+
+// Compter les caractères
+function compterCaracteres(chaine) {
+  return chaine.length;
+}
+
+// Mettre les mots en majuscule (première lettre)
+function mettreMajuscule(phrase) {
+  return phrase
+    .split(' ')
+    .map(mot => mot.charAt(0).toUpperCase() + mot.slice(1))
+    .join(' ');
+}

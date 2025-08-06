@@ -1,0 +1,19 @@
+// Trouver la valeur maximale
+function trouverMax(tableau) {
+  return Math.max(...tableau);
+}
+
+// Trouver la valeur minimale
+function trouverMin(tableau) {
+  return Math.min(...tableau);
+}
+
+// Somme d’un tableau
+function sommeTableau(tableau) {
+  return tableau.reduce((somme, valeur) => somme + valeur, 0);
+}
+
+// Filtrer un tableau selon une condition (fonction de rappel)
+function filtrerTableau(tableau, condition) {
+  return tableau.filter(condition);
+}
